@@ -1,0 +1,2 @@
+# No extra deps — stdlib only (csv, json, argparse, hashlib, re, random).
+# Python 3.8+ is enough.
